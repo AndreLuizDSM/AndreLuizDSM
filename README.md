@@ -1,16 +1,17 @@
-## Hi there 👋
+# Desenvolvedor Fullstack
 
-<!--
-**AndreLuizDSM/AndreLuizDSM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Foco em construção de sistemas escaláveis e manuteníveis. Atuando no desenvolvimento e manutenção de aplicações colaborativas, priorizando qualidade de software e separação de responsabilidades.
 
-Here are some ideas to get you started:
+## 🛠️ Stack e Ferramentas
+*   **Backend:** Java, Spring Boot, Spring Security, Maven, Gradle, JUnit, Mock.
+*   **Frontend:** JavaScript, TypeScript, Angular.
+*   **Arquitetura & Engenharia:** Arquitetura Hexagonal (Ports and Adapters), Clean Code.
+*   **Infraestrutura & Ambiente:** Docker.
+*   **Refatoração:** Sonarqube.
+*   **DevOps:** CI/CD, Colaboração e comunicação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Foco Atual e Evolução 
+*   **Engenharia e Arquitetura:** Aperfeiçoamento contínuo no Java, consolidando padrões arquiteturais (como Arquitetura Hexagonal) para a construção de projetos escaláveis.
+*   **Sistemas Distribuídos e Mensageria:** Estudo e implementação de comunicação assíncrona e arquitetura orientada a eventos com RabbitMQ e Kafka.
+*   **Segurança:** Proteção de APIs e controle de acesso com Spring Security.
+*   **Cloud:** Aprender a transicionar o projeto local para a nuvem, usando os sistemas da AWS e Microsoft Azure para deploys e gerenciamento de serviços.
