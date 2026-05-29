@@ -5,10 +5,11 @@ Foco em construção de sistemas escaláveis e manuteníveis. Atuando no desenvo
 ## 🛠️ Stack e Ferramentas
 *   **Backend:** Java, Spring Boot, Spring Security, Maven, Gradle, JUnit, Mock.
 *   **Frontend:** JavaScript, TypeScript, Angular.
+*   **Banco de dados:** PostgreSQL e MongoDB.
 *   **Arquitetura & Engenharia:** Arquitetura Hexagonal (Ports and Adapters), Clean Code.
-*   **Infraestrutura & Ambiente:** Docker.
+*   **Infraestrutura & Ambiente:** Docker e Docker-compose.
 *   **Refatoração:** Sonarqube.
-*   **DevOps:** CI/CD, Colaboração e comunicação.
+*   **DevOps:** CI/CD, Git/GitHub, GitHub Actions, Colaboração e comunicação.
 
 ## 📈 Foco Atual e Evolução 
 *   **Engenharia e Arquitetura:** Aperfeiçoamento contínuo no Java, consolidando padrões arquiteturais (como Arquitetura Hexagonal) para a construção de projetos escaláveis.
